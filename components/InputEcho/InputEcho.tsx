@@ -1,29 +1,17 @@
 'use client'
+
 import { useState } from 'react'
 
 export default function InputEcho() {
-  
-    //
-    // A. Gestão de Estados
-    const [texto, setTexto] = useState("")
+    const [texto, setTexto] = useState('')
 
-
-    // 
-    // B. Renderização de componentes
     return (
-        <section className="bg-blue-300 p-2 pb-4 mt-6 rounded-xl">
-
-            <h2>Input de Texto e seu Input</h2>
-            
-            <input
-                type="text"
-                placeholder="Escreva algo..."
-                className="bg-green-500 hover:bg-green-600 active:bg-green-700 hover:pointer text-white font-bold py-2 px-4 m-2 border border-green-700 rounded"
-                value={texto}
-                onChange={(event) => setTexto(event.target.value)}
-
-            />
-            <p>Texto digitado: {texto}</p> 
+        <section className="mt-4 rounded-xl bg-slate-50 p-4">
+            <label htmlFor="input-texto" className="block font-semibold">Texto</label>
+            <input id="input-texto" type="text" value={texto}
+                onChange={event => setTexto(event.target.value)}
+                className="mt-2 w-full rounded-md border border-slate-500 bg-white px-3 py-2" />
+            <p className="mb-0 wrap-break-word">Texto digitado: {texto}</p>
         </section>
     )
 }

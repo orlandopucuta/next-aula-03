@@ -46,3 +46,42 @@ ul {
 
 li {margin-top: 6px;}
 
+
+.contador {
+  color: #172554;
+}
+
+.contador-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.contador-acoes button {
+  min-width: 48px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid #1e3a8a;
+  border-radius: 8px;
+  background: #1e3a8a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contador-acoes button:hover:not(:disabled) {
+  background: #1e40af;
+}
+
+.contador-acoes button:disabled {
+  background: #dbeafe;
+  color: #475569;
+  border-color: #94a3b8;
+  cursor: default;
+}
+
+.contador-acoes button:last-child:not(:disabled) {
+  background: white;
+  color: #1e3a8a;
+}

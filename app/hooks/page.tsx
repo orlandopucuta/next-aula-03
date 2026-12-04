@@ -5,7 +5,7 @@ import InputEcho from "@/components/InputEcho/InputEcho"
 import Produtos from "@/components/Produtos/Produtos"
 import SeletorTecno from "@/components/SeletorTecno/SeletorTecno"
 import Tarefas from "@/components/Tarefas/Tarefas"
-import Tecnologias from "@/components/Tecnologias/Tecnologias"
+import Tecnologias from "@/components/tecnologias-temp/Tecnologias"
 
 export default function HooksPage() {
 
@@ -28,14 +28,14 @@ export default function HooksPage() {
 
             <Contador />
             
-            {/* <InputEcho /> */}
+            <InputEcho />
 
             
-            {/* <SeletorTecno /> */}
+            <SeletorTecno />
 
-            {/* <Tarefas /> */}
+           <Tarefas />
 
-            {/* <Tecnologias /> */}
+            <Tecnologias />
 
             {/* <FetchUser /> */}
 
