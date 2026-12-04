@@ -35,3 +35,14 @@ export interface Produto {
     title: string
     image: string
 }
+export interface Rating {
+    rate: number
+    count: number
+}
+
+export interface Product extends Produto {
+    price: string
+    description: string
+    category: string
+    rating: Rating
+}
